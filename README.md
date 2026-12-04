@@ -7,7 +7,7 @@
 ## 1. Thông tin sinh viên & Link Video Demo
 
 - **Tên thư mục / Repository nộp bài:** `D19CNPM3_24810310226_Nguyễn Minh Đức_BilliardsClub`
-- **Link Video chạy Demo (YouTube / Google Drive):** _[Điền link video demo tại đây trước khi nộp]_
+- **Link Video chạy Demo (YouTube / Google Drive):** https://drive.google.com/file/d/1dkzS5YHTZ-Adu3H4LASaRU1owdmAeIqo/view?usp=drive_link
 
 ---
 
